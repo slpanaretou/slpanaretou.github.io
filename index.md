@@ -9,8 +9,6 @@ Born in Glasgow and raised in East Dunbartonshire, I began my undergraduate stud
 
 ## Projects
 
-This is a test \| pipe
-
 - **May 2026 - Present:** Intern \| Hedley Single Molecule Laboratory
 - **July 2026 - Present:** Organiser \| Scottish Conference in Optical Technologies
 
