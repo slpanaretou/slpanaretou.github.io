@@ -10,11 +10,11 @@ Worked as a summer intern in the Hedley Single Molecule Laboratory, contributing
 
 My work included:
 
-- Design of a fail-safe interlock-integrated electro-mechanical laser shutter. 
+- Design and engineering of an AURPO-complient electro-mechanical laser shutter system to integrate into the lab's laser interlock. 
 - Laser safety certification.
 - Preparation of spectroscopic slides under clean-room conditions.
 - Performing and analysing single-molecule spectroscopy (SMS) measurements on materials synthesised by collaborating research groups.
-- Developing image-processing features for the Hedley Lab Confocal (HLC) software to improve measurement precision.
+- Developing image-processing features for the lab's measurement software to improve measurement precision.
 - Developing deconvolution methods for photon-measurement data.
 
 **Programming experience:** Python · CAD · VHDL · C++
