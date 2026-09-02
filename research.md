@@ -4,11 +4,11 @@ title: Research
 ---
 
 ### Hedley Single Molecule Laboratory
-**School of Chemistry, University of Glasgow | May–September 2026**
+**School of Chemistry, University of Glasgow | May 2026 - Present**
 
-Worked as a summer intern in the Hedley Single Molecule Laboratory, contributing to experimental, computational, and instrumentation-focused researusch in single-molecule spectroscopy.
+Worked as a summer intern in the Hedley Single Molecule Laboratory, contributing to experimental, computational, and instrumentation-focused research in single-molecule spectroscopy.
 
-My work included:
+My work includes:
 
 - Design and development of an AURPO-compliant electro-mechanical laser shutter system to integrate into the lab's laser interlock. 
 - Laser safety certification.
