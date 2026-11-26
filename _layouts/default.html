@@ -1,130 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} SLP-PAW </title>
 
-  <title>{{ page.title }} | Simon Panaretou</title>
+  <style> 
+  /*The style section is CSS therefore you can do commentary like this -------------------------------*/
+  
+    html {
+      background-color: #000000; <!-- black -->
+    }  
 
-  <style>
-
-    body {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 0 20px;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
+    body{
+    color: #ffffff;
     }
-
-    /* Banner */
-
-    header {
-      margin-bottom: 40px;
-    }
-
-    .banner {
-      position: relative;
-      width: 100%;
-    }
-
-    .banner img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* Name and university on the right side of the image */
-
-    .banner-text {
-      position: absolute;
-      top: -6%;
-      left: 50%;
-      transform: translateX(-50%);
-      color: white;
-      text-align: center;
-      background: rgba(0, 0, 0, 0.45);
-      padding: 15px 20px;
-      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
-      border-radius: 5px;
-    }
-
-    .banner-text h1 {
-      margin: 0;
-      font-size: 2em;
-    }
-
-    .banner-text p {
-      margin: 5px 0 0;
-      font-size: 0.95em;
-    }
-
-    /* Navigation */
-
+    
     nav {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      padding: 15px 0;
-      border-top: 1px solid #ccc;
-      border-bottom: 1px solid #ccc;
+    justify-content: space-around; /* Distributes the links evenly with space around them */
+    align-items: center; /* Vertically centres the links within the navigation bar */
+    padding: 18px 0; /* Adds 18px of space above and below; 0px on the sides */
+    }  
+    
+    
+  footer {
+      border-top: 1px solid #dddddd;
+      color: #F5FF00;
     }
-
-    nav a {
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    /* Page content */
-
-    main {
-      padding: 0 20px;
-    }
-
-    /* Footer */
-
-    footer {
-      margin-top: 60px;
-      padding: 20px 0;
-      border-top: 1px solid #ccc;
-      font-size: 0.9em;
-    }
-
-  </style>
+    /*End of style section ---------------------------------------------------------------------------*/
+  </style> 
+  
 </head>
 
+
 <body>
-
   <header>
-
-    <div class="banner">
-
-      <img src="{{ '/assets/banner.png' | relative_url }}" alt="Banner">
-
-      <div class="banner-text">
-        <h1>Simon Panaretou</h1>
-        <p>Chemical Physics · University of Glasgow</p>
-      </div>
-
-    </div>
-
-    <nav>
-      <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/research.html' | relative_url }}">Research</a>
+  <nav>
+      <a href="{{ '/index.html' | relative_url }}">Home</a>
       <a href="{{ '/cv.html' | relative_url }}">CV</a>
-      <a href="{{ '/contact.html' | relative_url }}">Contact</a>
-    </nav>
-
+    </nav>  
   </header>
-
-  <main>
-    {{ content }}
-  </main>
-
+  {{ content }}
   <footer>
-    <p>© {{ 'now' | date: "%Y" }} Simon Panaretou</p>
+    <p>© {{ 'now' | date: "%Y" }} Simon L. Panaretou</p>
   </footer>
 
 </body>

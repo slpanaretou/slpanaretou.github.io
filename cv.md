@@ -1,5 +1,5 @@
 ---
 layout: default
-title: Curriculum Vitae
+title: Home
 ---
-
+CV 
