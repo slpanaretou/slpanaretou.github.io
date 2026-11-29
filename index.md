@@ -19,5 +19,5 @@ Born in Glasgow and raised in East Dunbartonshire, I began my undergraduate stud
 * **May 2026 - Present:** Intern \| Hedley Single Molecule Laboratory
 * **Oct 2025 - Present** AV Technician \| Queen Margaret Union
 * **Sep 2024 - Present:** Undergraduate Student of Chemical Physics \| University of Glasgow
-* **Nov 2023 - Present** Conservationist \| Mugdock Country Park
+* **Nov 2023 - Present:** Conservationist \| Mugdock Country Park
 
