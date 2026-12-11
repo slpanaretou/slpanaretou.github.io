@@ -2,84 +2,244 @@
 <html lang="en">
 
 <head>
-  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} SLP </title>         <!-- changes browser tab name partly, alongside wtv the title is called in the .md file-->  
 
-  <style> 
-  /*The style section is CSS therefore you can do commentary like this -------------------------------*/
-  
-    html {
-      background-color: #000000; <!-- black -->
-    }  
+    <title>{{ page.title }} SLP</title>
 
-    body {
-    color: #ffffff;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 30px;
-}
-    
-    nav {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    align-items: center; /* Vertically centres the links within the navigation bar */
-    padding: 18px 0; /* Adds 18px of space above and below; 0px on the sides */
-    }  
-    
-    nav a {
-    color: #FF10F0; /* elecrtic neon pink */
-    text-decoration: none;
-    font-size: 40px;
+    <style>
 
-    /* creates the boxes */
-    border: 2px solid #FF10F0;
-    padding: 10px 25px;
-    border-radius: 8px;
+        /* GENERAL PAGE STYLING */
 
-    /* smooth tansitioning when hovering */
-    transition: 0.3s;
-    }
+        html {
+            background-color: #000000;
+        }
 
-    nav a:visited {
-    color: #FF10F0
-    }
-    
-    nav a:hover {
-    background-color: #FF10F0;
-    color: #000000;
-}
+        body {
+            color: #ffffff;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
 
-  header {
-  border-bottom: 2px solid #FF10F0;
-}
-    
-  footer {
-      border-top: 2px solid #FF10F0;
-      color: #F5FF00;
-    }
 
-    /*End of style section ---------------------------------------------------------------------------*/
-  </style> 
-  
+        /* NAVIGATION BAR */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            align-items: center;
+            padding: 18px 0;
+        }
+
+        nav a {
+            color: #FF10F0;
+            text-decoration: none;
+            font-size: 40px;
+            border: 2px solid #FF10F0;
+            padding: 10px 25px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:visited {
+            color: #FF10F0;
+        }
+
+        nav a:hover {
+            background-color: #FF10F0;
+            color: #000000;
+        }
+
+        header {
+            border-bottom: 2px solid #FF10F0;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            border-top: 2px solid #FF10F0;
+            color: #F5FF00;
+        }
+
+
+        /* NEWS PAGE */
+
+        .news-page {
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .news-page > h1,
+        .news-page > p {
+            text-align: center;
+        }
+
+
+        /* TIMELINE CONTAINER */
+
+        .news-timeline {
+            position: relative;
+            box-sizing: border-box;
+            width: 650px;
+            max-width: 100%;
+            margin: 30px auto;
+            left: 77px;
+            text-align: left;
+        }
+
+
+        /* INDIVIDUAL TIMELINE ENTRIES */
+
+        .news-entry {
+            position: relative;
+            box-sizing: border-box;
+            border-left: 2px solid #FF10F0;
+            padding: 0 20px 35px 28px;
+            margin: 0;
+            width: 100%;
+            text-align: left;
+        }
+
+
+        /* PINK TIMELINE DOTS */
+
+        .news-entry::before {
+            content: "";
+            position: absolute;
+            left: -7px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background-color: #FF10F0;
+            border-radius: 50%;
+        }
+
+
+        /* YEAR MARKER */
+
+        .news-year {
+            border-left: none;
+            padding: 0 20px 25px 28px;
+            text-align: left;
+        }
+
+        .news-year::before,
+        .news-year::after {
+            display: none;
+        }
+
+        .news-year h3 {
+            width: 60px;
+            margin: 0 0 0 -58px;
+            color: #ffffff;
+            text-align: center;
+        }
+
+
+        /* DATES */
+
+        .news-date {
+            color: #FF10F0;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+
+        /* ENTRY HEADINGS */
+
+        .news-entry h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+
+        /* PHOTOGRAPHS */
+
+        .news-entry img {
+            display: block;
+            max-width: 420px;
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 10px 0 0;
+        }
+
+
+        /* PHOTOGRAPH CAPTIONS */
+
+        .news-entry em {
+            color: #aaaaaa;
+            font-size: 0.85em;
+        }
+
+
+        /* REMOVE EXTRA SPACE AFTER FINAL ENTRY */
+
+        .news-entry:last-child {
+            padding-bottom: 0;
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            body {
+                padding: 0 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                font-size: 24px;
+                padding: 8px 15px;
+            }
+
+            .news-page {
+                max-width: 100%;
+            }
+
+            .news-timeline {
+                width: 100%;
+            }
+
+            .news-entry img {
+                max-width: 100%;
+            }
+        }
+
+    </style>
+
 </head>
 
 
 <body>
-  <header>
-  <nav>
-      <a href="{{ '/index.html' | relative_url }}">Home</a>
-      <a href="{{ '/news.html' | relative_url }}">News</a>
-      <a href="{{ '/cv.html' | relative_url }}">CV</a>
-      <a href="{{ '/contact.html' | relative_url }}">Contact</a>
-    </nav>  
-  </header>
-  {{ content }}
-  <footer>
-    <p>© {{ 'now' | date: "%Y" }} Simon L. Panaretou</p>
-  </footer>
+
+    <header>
+        <nav>
+            <a href="{{ '/index.html' | relative_url }}">Home</a>
+            <a href="{{ '/news.html' | relative_url }}">News</a>
+            <a href="{{ '/cv.html' | relative_url }}">CV</a>
+            <a href="{{ '/contact.html' | relative_url }}">Contact</a>
+        </nav>
+    </header>
+
+    {{ content }}
+
+    <footer>
+        <p>© {{ 'now' | date: "%Y" }} Simon L. Panaretou</p>
+    </footer>
 
 </body>
 </html>
