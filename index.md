@@ -11,11 +11,23 @@ title: Home
     align-items: start;
 }
 
+.home-figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
 .home-photo {
     width: 100%;
     max-width: 350px;
     border-radius: 8px;
-    margin-top: 20px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.photo-caption {
+    font-size: 0.85rem;
+    color: #aaaaaa;
+    font-style: italic;
 }
 
 @media (max-width: 650px) {
@@ -43,17 +55,20 @@ Born in Glasgow and raised in East Dunbartonshire, I began my undergraduate stud
 
 ## Current Ventures
 
-* **Oct 2026 - Present:** President | University of Glasgow Alchemist Society
-* **July 2026 - Present:** Organiser | Scottish Conference in Optical Technologies
-* **May 2026 - Present:** Intern | Hedley Single Molecule Laboratory
-* **Oct 2025 - Present:** AV Technician | Queen Margaret Union
-* **Sep 2024 - Present:** Undergraduate Student of Chemical Physics | University of Glasgow
-* **Nov 2023 - Present:** Conservationist | Mugdock Country Park
+* **Oct 2026 - Present:** President \| University of Glasgow Alchemist Society
+* **July 2026 - Present:** Organiser \| Scottish Conference in Optical Technologies
+* **May 2026 - Present:** Intern \| Hedley Single Molecule Laboratory
+* **Oct 2025 - Present:** AV Technician \| Queen Margaret Union
+* **Sep 2024 - Present:** Undergraduate Student of Chemical Physics \| University of Glasgow
+* **Nov 2023 - Present:** Conservationist \| Mugdock Country Park
 
 </div>
 
-<div>
-<img class="home-photo" src="{{ '/assets/laundryRoom.jpg' | relative_url }}" alt="Portrait of Simon">
-</div>
+<figure class="home-figure">
+    <img class="home-photo" src="{{ '/assets/laundryRoom.jpg' | relative_url }}" alt="Portrait of Simon">
+    <figcaption class="photo-caption">
+        Photograph by @samlrolls
+    </figcaption>
+</figure>
 
 </div>
