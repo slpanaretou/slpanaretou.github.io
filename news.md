@@ -8,7 +8,7 @@ title: News
     <p>Recent achievements, research and activities.</p>
 </div>
 
-<hr class="intro-divider">
+<!-- hr class="intro-divider"                     can add this white line back later if wanted--->
 
 <div class="news-timeline">
 
@@ -19,21 +19,70 @@ title: News
     <div class="news-year">
 
         <div class="news-entry">
-            <span class="news-date">11 DECEMBER</span>
-            <h3>Alchemist Society Presidency</h3>
+            <span class="news-date">23 October</span>
+            <h3>Committee Candidacy | RSC GWOS</h3>
+            <p>Running as a candidate to join the committee (specifically as Assistant Secretary) of the Royal Society of Chemistry's Glasgow and West of Scotland Local Section.</p>
+
+            <div class="news-photos">
+                <img src="/assets/rsc_gwos.jpeg"
+                     alt="RSC GWOS">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">01 October</span>
+            <h3>Elected President | Alchemists</h3>
             <p>Elected President of the University of Glasgow Alchemist Society.</p>
+
+            <div class="news-photos">
+                <img src="/assets/alchemistLogoBanner.png"
+                     alt="Alchemists">
+            </div>
         </div>
 
         <div class="news-entry">
-            <span class="news-date">28 NOVEMBER</span>
-            <h3>Scottish Conference in Optical Technologies</h3>
-            <p>Began organising the Scottish Conference in Optical Technologies.</p>
+            <span class="news-date">18 September</span>
+            <h3>Undergraduate Researcher | Hedley Lab</h3>
+            <p>After the summer I continued my affiliation with the Hedley Single Molecule Laboratory; pursuing research and involvement with the group alongside my studies.</p>
+            <div class="news-photos">
+                <img src="/assets/hedleylablogo.png"
+                     alt="Hedley Lab Logo">
+            </div>
         </div>
 
         <div class="news-entry">
-            <span class="news-date">26 MAY</span>
-            <h3>Research Internship</h3>
-            <p>Started my internship at the Hedley Single Molecule Laboratory.</p>
+            <span class="news-date">06 July</span>
+            <h3>Joined Organising Committee | SCOT</h3>
+            <p>Joined the organising committee for the Scottish Conference in Optical Technologies.</p>
+            <div class="news-photos">
+                <img src="/assets/scot_conference_logo.jpeg"
+                     alt="SCOT Conference Logo">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">26 May</span>
+            <h3>Summer Research Internship | Hedley Lab</h3>
+            <p>Started an internship at the Hedley Single Molecule Laboratory.</p>
+            <div class="news-photos">
+                <img src="/assets/hedleylablogo.png"
+                     alt="Hedley Lab Logo">
+            </div>
+        </div>
+
+
+        <div class="news-entry">
+            <span class="news-date">25 March</span>
+            <h3>Guest Lecture | Alchemists</h3>
+            <p>Organised and chaired a guest lecture for the University of Glasgow Alchemist Society featuring my good friend Dr Neel Mackinnon.</p>
+
+            <div class="news-photos">
+                <img src="/assets/neelAndI.jpg"
+                     alt="Photograph with Dr Neel Mackinnon">
+
+                <img src="/assets/NeelTalk.jpg"
+                     alt="Guest lecture poster">
+            </div>
         </div>
 
     </div>
@@ -47,14 +96,80 @@ title: News
     <div class="news-year">
 
         <div class="news-entry">
-            <span class="news-date">15 DECEMBER</span>
-            <h3>Example News Entry</h3>
-            <p>A previous achievement or announcement.</p>
+            <span class="news-date">09 October</span>
+            <h3>Chemistry Alumni Panel | Alchemists</h3>
+            <p>In my capacity as Vice President of the University of Glasgow Alchemist Society, I chaired an alumni panel for the School of Chemistry. Thank you to the panelists: Katy Mallon, Dr Connor Wells, Dr Nicola Wade, and Dr James Campbell.</p>
+
+            <div class="news-photos">
+                <img src="/assets/alumniPanel.jpg"
+                     alt="Alumni Panel">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">03 October</span>
+            <h3>Elected Vice President | Alchemists</h3>
+            <p>Became Vice President of the University of Glasgow Alchemist Society.</p>
+            <div class="news-photos">
+                <img src="/assets/alchemistLogoBanner.png"
+                     alt="Alchemists">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">08 September</span>
+            <h3>Undergraduate Programme Transfer</h3>
+            <p>Transferred from the Mathematics &amp; Physics programme to the Chemical Physics programme.</p>
+            <div class="news-photos">
+                <img src="/assets/Unboxed-colour-logo-white-text.png"
+                     alt="UofG">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">03 April</span>
+            <h3>Glasgow University Big Band</h3>
+            <p>Became Treasurer and Head of Rhythm Section for the Glasgow University Big Band.</p>
+            <div class="news-photos">
+                <img src="/assets/GUBBLogoWhite.png"
+                     alt="GUBB Logo White">
+            </div>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- 2024 -->
+
+    <div class="news-year-heading">2024</div>
+
+    <div class="news-year">
+
+        <div class="news-entry">
+            <span class="news-date">09 October</span>
+            <h3>Elected Committee Member | Alchemists</h3>
+            <p>Joined the committee of the University of Glasgow Alchemist Society as the 1st year representative.</p>
+            <div class="news-photos">
+                <img src="/assets/alchemistLogoBanner.png"
+                     alt="Alchemists">
+            </div>
+        </div>
+
+        <div class="news-entry">
+            <span class="news-date">16 September</span>
+            <h3>Entering the University of Glasgow</h3>
+            <p>Began an undergraduate degree in Mathematics &amp; Physics at the University of Glasgow.</p>
+            <div class="news-photos">
+                <img src="/assets/Unboxed-colour-logo-white-text.png"
+                     alt="UofG">
+            </div>
         </div>
 
     </div>
 
 </div>
+
 
 <style>
 
@@ -168,6 +283,21 @@ title: News
     .news-entry h3 {
         font-size: 1rem;
     }
+}
+
+/* NEWS PHOTOS */
+
+.news-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.news-photos img {
+    width: 48%;
+    height: auto;
+    border-radius: 5px;
 }
 
 </style>
