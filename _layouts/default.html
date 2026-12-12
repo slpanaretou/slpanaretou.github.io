@@ -9,7 +9,9 @@
 
     <style>
 
-        /* GENERAL PAGE STYLING */
+        /* =====================================
+           GENERAL PAGE STYLING
+        ===================================== */
 
         html {
             background-color: #000000;
@@ -23,7 +25,9 @@
         }
 
 
-        /* NAVIGATION BAR */
+        /* =====================================
+           NAVIGATION BAR
+        ===================================== */
 
         nav {
             display: flex;
@@ -57,7 +61,9 @@
         }
 
 
-        /* FOOTER */
+        /* =====================================
+           FOOTER
+        ===================================== */
 
         footer {
             border-top: 2px solid #FF10F0;
@@ -65,131 +71,9 @@
         }
 
 
-        /* NEWS PAGE */
-
-        .news-page {
-            width: 100%;
-            max-width: 850px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .news-page > h1,
-        .news-page > p {
-            text-align: center;
-        }
-
-
-        /* TIMELINE CONTAINER */
-
-        .news-timeline {
-            position: relative;
-            box-sizing: border-box;
-            width: 650px;
-            max-width: 100%;
-            margin: 30px auto;
-            left: 77px;
-            text-align: left;
-        }
-
-
-        /* INDIVIDUAL TIMELINE ENTRIES */
-
-        .news-entry {
-            position: relative;
-            box-sizing: border-box;
-            border-left: 2px solid #FF10F0;
-            padding: 0 20px 35px 28px;
-            margin: 0;
-            width: 100%;
-            text-align: left;
-        }
-
-
-        /* PINK TIMELINE DOTS */
-
-        .news-entry::before {
-            content: "";
-            position: absolute;
-            left: -7px;
-            top: 5px;
-            width: 12px;
-            height: 12px;
-            background-color: #FF10F0;
-            border-radius: 50%;
-        }
-
-
-        /* YEAR MARKER */
-
-        .news-year {
-            border-left: none;
-            padding: 0 20px 25px 28px;
-            text-align: left;
-        }
-
-        .news-year::before,
-        .news-year::after {
-            display: none;
-        }
-
-        .news-year h3 {
-            width: 60px;
-            margin: 0 0 0 -58px;
-            color: #ffffff;
-            text-align: center;
-        }
-
-
-        /* DATES */
-
-        .news-date {
-            color: #FF10F0;
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
-            text-align: left;
-        }
-
-
-        /* ENTRY HEADINGS */
-
-        .news-entry h3 {
-            margin-top: 0;
-            margin-bottom: 8px;
-            text-align: left;
-        }
-
-
-        /* PHOTOGRAPHS */
-
-        .news-entry img {
-            display: block;
-            max-width: 420px;
-            width: 100%;
-            height: auto;
-            border-radius: 6px;
-            margin: 10px 0 0;
-        }
-
-
-        /* PHOTOGRAPH CAPTIONS */
-
-        .news-entry em {
-            color: #aaaaaa;
-            font-size: 0.85em;
-        }
-
-
-        /* REMOVE EXTRA SPACE AFTER FINAL ENTRY */
-
-        .news-entry:last-child {
-            padding-bottom: 0;
-        }
-
-
-        /* MOBILE */
+        /* =====================================
+           MOBILE FORMATTING
+        ===================================== */
 
         @media (max-width: 700px) {
 
@@ -206,17 +90,6 @@
                 padding: 8px 15px;
             }
 
-            .news-page {
-                max-width: 100%;
-            }
-
-            .news-timeline {
-                width: 100%;
-            }
-
-            .news-entry img {
-                max-width: 100%;
-            }
         }
 
     </style>
@@ -225,6 +98,8 @@
 
 
 <body>
+
+    <!-- NAVIGATION -->
 
     <header>
         <nav>
@@ -235,7 +110,13 @@
         </nav>
     </header>
 
+
+    <!-- PAGE CONTENT -->
+
     {{ content }}
+
+
+    <!-- FOOTER -->
 
     <footer>
         <p>© {{ 'now' | date: "%Y" }} Simon L. Panaretou</p>
