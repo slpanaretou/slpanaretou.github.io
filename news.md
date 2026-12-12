@@ -234,7 +234,22 @@ title: News
 /* NEWS ENTRIES */
 
 .news-entry {
+    position: relative;
     margin-bottom: 20px;
+}
+
+/* TIMELINE DOTS */
+
+.news-entry::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 4px;
+    width: 9px;
+    height: 9px;
+    background-color: #FF10F0;
+    border: 2px solid #000000;
+    border-radius: 50%;
 }
 
 /* DATES */
