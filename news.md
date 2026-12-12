@@ -255,7 +255,7 @@ title: News
     top: 4px;
     width: 9px;
     height: 9px;
-    background-color: #FF10F0;
+    background-color: #F5FF00;
     border: 2px solid #000000;
     border-radius: 50%;
 }
