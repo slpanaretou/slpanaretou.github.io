@@ -31,6 +31,19 @@ title: News
         </div>
 
         <div class="news-entry">
+            <span class="news-date">12 November</span>
+            <h3>Technology Scotland Annual Dinner & Awards| SCOT</h3>
+            <p>Attended the Technology Scotland Annual Dinner & Awards with my colleagues on the organising committee of the Scottish Conference in Optical Technologies.</p>
+            <div class="news-photos">
+                <img src="/assets/techscotawards1.jpeg"
+                     alt="Technology Scotland Awards 1">
+
+                <img src="/assets/techscotawards2.jpeg"
+                     alt="Technology Scotland Awards 2">
+            </div>
+        </div>
+
+        <div class="news-entry">
             <span class="news-date">23 October</span>
             <h3>Committee Candidacy | RSC GWOS</h3>
             <p>Running as a candidate to join the committee (specifically as Assistant Secretary) of the Royal Society of Chemistry's Glasgow and West of Scotland Local Section.</p>
