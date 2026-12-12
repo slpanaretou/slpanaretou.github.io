@@ -131,7 +131,8 @@ title: News
 
             <div class="news-photos">
                 <img src="/assets/alumniPanel.jpg"
-                     alt="Alumni Panel">
+                     alt="Alumni Panel"
+                     style="width: 98%;">
             </div>
         </div>
 
