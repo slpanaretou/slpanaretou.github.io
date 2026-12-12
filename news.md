@@ -172,7 +172,7 @@ title: News
 
         <div class="news-entry">
             <span class="news-date">03 April</span>
-            <h3>Glasgow University Big Band</h3>
+            <h3>Elected Treasurer | GUBB</h3>
             <p>Became Treasurer and Head of Rhythm Section for the Glasgow University Big Band.</p>
             <div class="news-photos">
                 <img src="/assets/GUBBLogoWhite.png"
