@@ -19,6 +19,18 @@ title: News
     <div class="news-year">
 
         <div class="news-entry">
+            <span class="news-date">09 December</span>
+            <h3>Christmas Dinner & Pantomime | Hedley Lab</h3>
+            <p>Had dinner at Sugo Pasta and attended 'Snow White and the Seven Muppets' with Gordon, Olga, Filipp, Ozora, Natalie, Grant, Anna B, Lena, and Chris. </p>
+
+            <div class="news-photos">
+                <img src="/assets/hedleylablogo.png"
+                     alt="Hedley Lab Logo"
+                     style="width: 40%;">
+            </div>
+        </div>
+
+        <div class="news-entry">
             <span class="news-date">23 October</span>
             <h3>Committee Candidacy | RSC GWOS</h3>
             <p>Running as a candidate to join the committee (specifically as Assistant Secretary) of the Royal Society of Chemistry's Glasgow and West of Scotland Local Section.</p>
