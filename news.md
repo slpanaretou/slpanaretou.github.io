@@ -25,7 +25,8 @@ title: News
 
             <div class="news-photos">
                 <img src="/assets/rsc_gwos.jpeg"
-                     alt="RSC GWOS">
+                     alt="RSC GWOS"
+                     style="width: 30%;">
             </div>
         </div>
 
@@ -36,7 +37,8 @@ title: News
 
             <div class="news-photos">
                 <img src="/assets/alchemistLogoBanner.png"
-                     alt="Alchemists">
+                     alt="Alchemists"
+                     style="width: 40%;">
             </div>
         </div>
 
@@ -46,7 +48,8 @@ title: News
             <p>After the summer I continued my affiliation with the Hedley Single Molecule Laboratory; pursuing research and involvement with the group alongside my studies.</p>
             <div class="news-photos">
                 <img src="/assets/hedleylablogo.png"
-                     alt="Hedley Lab Logo">
+                     alt="Hedley Lab Logo"
+                     style="width: 40%;">
             </div>
         </div>
 
@@ -56,7 +59,8 @@ title: News
             <p>Joined the organising committee for the Scottish Conference in Optical Technologies.</p>
             <div class="news-photos">
                 <img src="/assets/scot_conference_logo.jpeg"
-                     alt="SCOT Conference Logo">
+                     alt="SCOT Conference Logo"
+                     style="width: 25%;">
             </div>
         </div>
 
@@ -66,7 +70,8 @@ title: News
             <p>Started an internship at the Hedley Single Molecule Laboratory.</p>
             <div class="news-photos">
                 <img src="/assets/hedleylablogo.png"
-                     alt="Hedley Lab Logo">
+                     alt="Hedley Lab Logo"
+                     style="width: 40%;">
             </div>
         </div>
 
@@ -112,7 +117,8 @@ title: News
             <p>Became Vice President of the University of Glasgow Alchemist Society.</p>
             <div class="news-photos">
                 <img src="/assets/alchemistLogoBanner.png"
-                     alt="Alchemists">
+                     alt="Alchemists"
+                     style="width: 40%;">
             </div>
         </div>
 
@@ -132,7 +138,8 @@ title: News
             <p>Became Treasurer and Head of Rhythm Section for the Glasgow University Big Band.</p>
             <div class="news-photos">
                 <img src="/assets/GUBBLogoWhite.png"
-                     alt="GUBB Logo White">
+                     alt="GUBB Logo White"
+                     style="width: 25%;">
             </div>
         </div>
 
@@ -152,7 +159,8 @@ title: News
             <p>Joined the committee of the University of Glasgow Alchemist Society as the 1st year representative.</p>
             <div class="news-photos">
                 <img src="/assets/alchemistLogoBanner.png"
-                     alt="Alchemists">
+                     alt="Alchemists"
+                     style="width: 40%;">
             </div>
         </div>
 
