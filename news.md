@@ -31,6 +31,18 @@ title: News
         </div>
 
         <div class="news-entry">
+            <span class="news-date">16 October</span>
+            <h3>Celebrated HLA day | Hedley Lab</h3>
+            <p>Celebrated HLA day with Gordon, Ozora, Olga, Anna M, Anna B, Natalie, and Lena. Olga made excellent HLA cinnamon rolls.</p>
+
+            <div class="news-photos">
+                <img src="/assets/hedleylablogo.png"
+                     alt="Hedley Lab Logo"
+                     style="width: 40%;">
+            </div>
+        </div>
+
+        <div class="news-entry">
             <span class="news-date">01 October</span>
             <h3>Elected President | Alchemists</h3>
             <p>Elected President of the University of Glasgow Alchemist Society.</p>
